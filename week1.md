@@ -9,7 +9,7 @@
 
 <a href="https://www.w3schools.com">link for w3schools</a>
 
-<p>Y<br> Y<br> Y<br>Y<br>Y<br>Y<br>Y<br>Y<br>Y<br>Y<br>Y<br>Y<br>Y<br></p>
+
 </body>
 
 <a href="#" class="back-to-top">︽</a>
