@@ -4,10 +4,8 @@
 
 # 超連結
 
+
 <!DOCTYPE html>
-<html>
-<body>
-＜blockquote＞<!DOCTYPE html>
 <html>
 <head>
 <title>Page Title</title>
@@ -19,9 +17,7 @@
 
 </body>
 </html>
-＜/blockquote＞
-</body>
-</html>
+
 
 
 # Markdown
