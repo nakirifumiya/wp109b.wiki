@@ -5,7 +5,7 @@
 # 超連結
 
 
-<script src="https://gist.github.com/nakirifumiya/bfb2fd8d850339a24cff470445147e9b.js"></script>
+<script src="https://bl.ocks.org/nakirifumiya/bfb2fd8d850339a24cff470445147e9b.js"></script>
 
 
 # Markdown
