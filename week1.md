@@ -4,21 +4,18 @@
 
 # 超連結
 
-<pre>
-<!DOCTYPE html>
-</pre>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-<pre>
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-</pre>
-</body>
-</html>
-</pre>
+
+`<!DOCTYPE html>`
+`<html>`
+`<head>`
+`<title>Page Title</title>`
+`</head>`
+`<body>`
+`<h1>This is a Heading</h1>`
+`<p>This is a paragraph.</p>`
+`</body>`
+`</html>`
+
 
 # Markdown
 <pre>
