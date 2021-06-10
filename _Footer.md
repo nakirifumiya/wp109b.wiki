@@ -1,5 +1,13 @@
 # 課程:網頁設計
-font-size: 20px;
+.title {
+      color: black;
+      font-size: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      line-height: 16px;
+      line-height: 18px;
+    }
 
 欄位 | 內容
 -----|--------
