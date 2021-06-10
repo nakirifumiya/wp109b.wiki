@@ -1,5 +1,5 @@
 # 課程:網頁設計
-<font size="55">test</font>
+font-size: 20px;
 
 欄位 | 內容
 -----|--------
