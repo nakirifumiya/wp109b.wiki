@@ -3,21 +3,10 @@
 # 第一周筆記
 
 # 超連結
-<blockquote>
 
-<!DOCTYPE html>
-<html>
-	<body>
 
-	<h2>HTML Links</h2>
-	<p>HTML link are defined with the a tag:</p>
+<script src="https://gist.github.com/nakirifumiya/bfb2fd8d850339a24cff470445147e9b.js"></script>
 
-        <a href="https://www.w3schools.com/">this is a link</a>
-
-	</body>
-</html>
-
-</blockquote>
 
 # Markdown
 <pre>
