@@ -1,4 +1,4 @@
-## [回主頁](https://github.com/nakirifumiya/wp109b/wiki)
+## [回主頁](https://github.com/nakirifumiya/wp109b/wiki/%E9%9B%96%E7%84%B6%E9%80%99%E5%80%8B%E6%9D%B1%E8%A5%BF%E5%BE%88%E9%9B%A3%E7%94%A8-%E4%BD%86%E6%88%91%E4%B9%9F%E6%B2%92%E6%9C%89%E5%85%B6%E4%BB%96%E6%9D%B1%E8%A5%BF%E5%8F%AF%E4%BB%A5%E7%94%A8%E4%BA%86-%E5%93%AD%E5%93%AD)
 ---
 ## 第一周筆記
 ---
