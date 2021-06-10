@@ -7,7 +7,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-＆lt;!DOCTYPE html＆gt;
+＆lt!DOCTYPE html＆gt;
 ＆lt;html＆gt;
 ＆lt;head＆gt;
 ＆lt;title＆gt;Page Title＆lt;//title＆gt;
