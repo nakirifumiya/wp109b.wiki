@@ -12,6 +12,6 @@
 
 </body>
 
-<a href="#" class="back-to-top">︽</a>
+<a href="#" class="back-to-top">︽to the top︽</a>
 </html>
 
