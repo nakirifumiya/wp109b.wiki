@@ -4,7 +4,9 @@
 
 # 超連結
 
-
+<!DOCTYPE html>
+<html>
+<body>
 ＆lt;!DOCTYPE html＆gt;
 ＆lt;html＆gt;
 ＆lt;head＆gt;
@@ -15,7 +17,8 @@
 ＆lt;p＆gt;This is a paragraph.＆lt;//p＆gt;
 ＆lt;/body＆gt;
 ＆lt;/html＆gt;
-
+</body>
+</html>
 
 
 # Markdown
