@@ -6,6 +6,7 @@
 
 <pre>
 <!DOCTYPE html>
+</pre>
 <html>
 <head>
 <title>Page Title</title>
