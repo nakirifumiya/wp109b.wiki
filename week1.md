@@ -24,7 +24,7 @@
 
 ### Markdown
 * [Markdown維基百科範例](https://zh.wikipedia.org/wiki/Markdown)
----
+
 * Markdown語法
 ```
 # 一级標題
@@ -88,15 +88,6 @@
 <li>二十一</li>
 </ol>
 
-<p><a href="http://example.com">連結</a>。</p>
-
-<p><img alt="圖" title="icon" src="Icon-pictures.png" /></p>
-
-<blockquote>
-<p>Markdown使用電郵用字元「&gt;」來引用。</p>
-</blockquote>
-
-<p>行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。</p>
 ```
 * 瀏覽器顯示效果
 ---
