@@ -1,8 +1,9 @@
-# [回主頁](https://github.com/nakirifumiya/wp109b/wiki)
+## [回主頁](https://github.com/nakirifumiya/wp109b/wiki)
+---
+## 第一周筆記
+---
 
-# 第一周筆記
-
-# 超連結
+### 標題、段落、超連結
 
 ```
 <!DOCTYPE html>
@@ -12,16 +13,17 @@
 </head>
 <body>
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-<a href="https://www.w3schools.com/">this is a link</a>
+<h1>這是一級標題</h1>
+<p>這是一個段落</p>
+<a href="https://www.w3schools.com/">這是一個超連結</a>
 
 </body>
 </html>
 ```
+---
 
-
-# Markdown
+### Markdown
+[Markdown維基百科範例](https://zh.wikipedia.org/wiki/Markdown)
 ```
 # 一级標題
 
@@ -52,7 +54,7 @@
 ```
 
 
-
+---
 
 <a href="#" class="back-to-top">︽to the top︽</a>
 
