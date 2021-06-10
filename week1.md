@@ -4,6 +4,7 @@
 
 # 超連結
 
+<pre>
 <!DOCTYPE html>
 <html>
 <head>
@@ -16,7 +17,7 @@
 
 </body>
 </html>
-
+</pre>
 
 # Markdown
 <pre>
