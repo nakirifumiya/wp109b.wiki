@@ -88,3 +88,75 @@
 </body>
 </html>
 ```
+* title Attribute(標題屬性):
+
+  Example:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 title="I'm a header">The title Attribute</h2>
+
+<p title="I'm a tooltip">Mouse over this paragraph, to display the title attribute as a tooltip.</p>
+
+</body>
+</html>
+```
+---
+---
+## 排版跟字體
+* 字體大小:範例展示了字體由大到小的寫法
+  
+  Example:
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+
+</body>
+</html>
+```
+* 水平線
+
+  Example:
+
+```html
+<h1>This is heading 1</h1>
+<p>This is some text.</p>
+<hr>
+<h2>This is heading 2</h2>
+<p>This is some other text.</p>
+<hr>
+```
+* 強制換行
+
+  Example:
+
+```html
+<p>This is<br>a paragraph<br>with line breaks.</p>
+```
+* 不格式化
+
+  Example:
+
+```html
+<pre>
+  My Bonnie lies over the ocean.
+
+  My Bonnie lies over the sea.
+
+  My Bonnie lies over the ocean.
+
+  Oh, bring back my Bonnie to me.
+</pre>
+```
