@@ -5,7 +5,7 @@
 
 ### 標題、段落、超連結
 
-~~~
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -19,7 +19,7 @@
 
 </body>
 </html>
-~~~
+```
 ---
 
 ### Markdown
