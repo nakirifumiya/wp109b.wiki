@@ -368,3 +368,56 @@ ol.d {
 
 ---
 
+## CSS Layout - width and max-width:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.ex1 {
+  width: 500px;
+  margin: auto;
+  border: 3px solid #73AD21;
+}
+
+div.ex2 {
+  max-width: 500px;
+  margin: auto;
+  border: 3px solid #73AD21;
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Max-width</h2>
+
+<div class="ex1">This div element has width: 500px;</div>
+<br>
+
+<div class="ex2">This div element has max-width: 500px;</div>
+
+<p><strong>Tip:</strong> Drag the browser window to smaller than 500px wide, to see the difference between 
+the two divs!</p>
+
+</body>
+</html>
+```
+
+---
+
+## CSS Layout - The position Property:
+
+* position: absolute:
+![](https://github.com/nakirifumiya/wp109b/blob/4ec329311f08a094c6b6344a7f64c4cebf1b82cd/ss/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202021-06-12%20234519.png)
+* position: sticky:
+![](https://github.com/nakirifumiya/wp109b/blob/4ec329311f08a094c6b6344a7f64c4cebf1b82cd/ss/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202021-06-12%20234535.png)
+* position: fixed:
+![](https://github.com/nakirifumiya/wp109b/blob/4ec329311f08a094c6b6344a7f64c4cebf1b82cd/ss/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202021-06-12%20234606.png)
+* position: relative:
+![](https://github.com/nakirifumiya/wp109b/blob/4ec329311f08a094c6b6344a7f64c4cebf1b82cd/ss/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202021-06-12%20234619.png)
+* position: static:
+![](https://github.com/nakirifumiya/wp109b/blob/4ec329311f08a094c6b6344a7f64c4cebf1b82cd/ss/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202021-06-12%20234633.png)
+
+---
+---
+<a href="#" class="back-to-top">︽to the top︽</a>
