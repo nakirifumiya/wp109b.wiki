@@ -285,4 +285,83 @@ p {
 
 
   
-* CSS Box Model(盒子模型)
+* CSS Box Model(盒子模型):Box Model 主要由四個部分主成，由內而外分別是 Content (內容)、Padding (內邊距)、Border (邊框) 和 Margin (外邊距)
+
+![](https://github.com/nakirifumiya/wp109b/blob/7c0e3d698dbff50850c3aebf0ba5e2f0f5226a16/ss/css-box-model-01.jpg)
+
+* Padding (內邊距):
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  border: 2px solid powderblue;
+  padding: 30px;
+}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+* Margin (外邊距):
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  border: 2px solid powderblue;
+  margin: 50px;
+}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+---
+## Links
+### The target Attribute(目標屬性):
+  
+
+* _self - 默認。 在單擊時在同一窗口/選項卡中打開文檔
+
+* _blank - 在新窗口或選項卡中打開文檔
+
+* _parent - 在父框架中打開文檔
+
+* _top - 在整個窗口中打開文檔
+
+
+
+  
+### Absolute URLs vs. Relative URLs:
+
+兩個示例上都在 href 屬性中使用了絕對 URL（完整的網址）。
+
+本地鏈接（指向同一網站內頁面的鏈接）使用相對 URL（不帶“```https://www```”部分）指定：
+```html
+<h2>Absolute URLs</h2>
+<p><a href="https://www.w3.org/">W3C</a></p>
+<p><a href="https://www.google.com/">Google</a></p>
+
+<h2>Relative URLs</h2>
+<p><a href="html_images.asp">HTML Images</a></p>
+<p><a href="/css/default.asp">CSS Tutorial</a></p>
+```
