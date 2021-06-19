@@ -25,7 +25,7 @@ week8 | [https://github.com/nakirifumiya/wp109b/wiki/week8](https://github.com/n
 week9 |
 week10 |
 week11 |
-week12 |
+week12 |[https://github.com/nakirifumiya/wp109b/wiki/week12](https://github.com/nakirifumiya/wp109b/wiki/week12)
 week13 |
 week14 | 
 
