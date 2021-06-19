@@ -34,7 +34,7 @@ week14 |
 欄位 | 作業連結
 -----|--------
 homework1 | [https://nakirifumiya.github.io/wp109b/hw1.html](https://nakirifumiya.github.io/wp109b/hw1.html)
-homework2 | 
+homework2 | [https://github.com/nakirifumiya/wp109b/blob/main/hw/hw2.md](https://github.com/nakirifumiya/wp109b/blob/main/hw/hw2.md)
 homework3 |
 midterm |
 final |
