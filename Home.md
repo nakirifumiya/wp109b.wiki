@@ -22,10 +22,10 @@ week3 | [https://github.com/nakirifumiya/wp109b/wiki/week3](https://github.com/n
 week4 | [https://github.com/nakirifumiya/wp109b/wiki/week4](https://github.com/nakirifumiya/wp109b/wiki/week4)
 week5 | [https://github.com/nakirifumiya/wp109b/wiki/week5](https://github.com/nakirifumiya/wp109b/wiki/week5)
 week8 | [https://github.com/nakirifumiya/wp109b/wiki/week8](https://github.com/nakirifumiya/wp109b/wiki/week8)
-week9 |
+week9 | [https://github.com/nakirifumiya/wp109b/wiki/week9](https://github.com/nakirifumiya/wp109b/wiki/week9)
 week10 |
 week11 |
-week12 |[https://github.com/nakirifumiya/wp109b/wiki/week12](https://github.com/nakirifumiya/wp109b/wiki/week12)
+week12 | [https://github.com/nakirifumiya/wp109b/wiki/week12](https://github.com/nakirifumiya/wp109b/wiki/week12)
 week13 |
 week14 | 
 
