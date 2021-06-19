@@ -380,9 +380,9 @@ function myTimer() {
 
 ---
 
-## JavaScript HTML DOM Elements
+## [JavaScript HTML DOM Elements](https://www.w3schools.com/js/js_htmldom_elements.asp)
 
-## JavaScript HTML DOM Animation
+## [JavaScript HTML DOM Animation](https://www.w3schools.com/js/js_htmldom_animate.asp)
 
 ---
 ---
