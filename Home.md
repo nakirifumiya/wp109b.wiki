@@ -36,7 +36,7 @@ week14 |
 homework1 | [https://nakirifumiya.github.io/wp109b/hw1.html](https://nakirifumiya.github.io/wp109b/hw1.html)
 homework2 | [https://github.com/nakirifumiya/wp109b/blob/main/hw/hw2.md](https://github.com/nakirifumiya/wp109b/blob/main/hw/hw2.md)
 homework3 |
-midterm |
+midterm | [https://github.com/nakirifumiya/wp109b/wiki](https://github.com/nakirifumiya/wp109b/wiki)
 final |
 
 ---
